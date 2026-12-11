@@ -1,6 +1,7 @@
 # Agent Collaboration MCP Server
 
-[English version is here](README_en.md)
+> **Self-contained MCP server enabling AI coding agents (Claude Code, Gemini) to spawn, message, monitor, and coordinate peer agents across `tmux` sessions.**  
+> **📖 Full English Documentation:** **[README_en.md](README_en.md)**
 
 複数のAIエージェントが協調して作業できるようにする**完全自己完結型**MCPサーバーです。このツールをClaude Codeなどのエージェントに使わせることで、エージェントが他のエージェントを起動・制御し、チームとして複雑なタスクを実行できます。
 
